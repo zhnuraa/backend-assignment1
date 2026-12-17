@@ -1,0 +1,74 @@
+[
+  {
+    "id": "w-101",
+    "type": "cardio",
+    "date": "2026-12-01",
+    "durationMin": 40,
+    "calories": 420,
+    "notes": "Morning 5K jog around the botanical garden"
+  },
+  {
+    "id": "w-102",
+    "type": "strength",
+    "date": "2026-12-02",
+    "durationMin": 60,
+    "calories": 350,
+    "notes": "Upper body: bench press, pull-ups, overhead press"
+  },
+  {
+    "id": "w-103",
+    "type": "yoga",
+    "date": "2026-12-03",
+    "durationMin": 45,
+    "calories": 160,
+    "notes": "Evening vinyasa flow and hip mobility"
+  },
+  {
+    "id": "w-104",
+    "type": "hiit",
+    "date": "2026-12-05",
+    "durationMin": 25,
+    "calories": 330,
+    "notes": "Burpees, kettlebell swings, and mountain climbers"
+  },
+  {
+    "id": "w-105",
+    "type": "strength",
+    "date": "2026-12-07",
+    "durationMin": 65,
+    "calories": 410,
+    "notes": "Leg day: squats, Romanian deadlifts, lunges"
+  },
+  {
+    "id": "w-106",
+    "type": "cardio",
+    "date": "2026-12-09",
+    "durationMin": 50,
+    "calories": 510,
+    "notes": "Indoor cycling intervals at moderate-high resistance"
+  },
+  {
+    "id": "w-107",
+    "type": "swimming",
+    "date": "2026-12-11",
+    "durationMin": 45,
+    "calories": 460,
+    "notes": "1500m freestyle with kickboard warm-up"
+  },
+  {
+    "id": "w-108",
+    "type": "yoga",
+    "date": "2026-12-14",
+    "durationMin": 30,
+    "calories": 110,
+    "notes": "Recovery stretching after heavy training week"
+  },
+  {
+    "id": "1b53c260-c856-49c8-93af-fde5d2396de0",
+    "type": "strength",
+    "date": "2026-12-16",
+    "durationMin": 45,
+    "calories": 100,
+    "notes": "Силовые тренировки"
+  }
+]
