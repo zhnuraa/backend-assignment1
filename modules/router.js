@@ -39,7 +39,7 @@ export async function handleRequest(req, res) {
     return res.end(js);
   }
 
-  // GET и POST /api/workouts
+  // API
   if (pathname === '/api/workouts') {
     if (method === 'GET') {
       const type = url.searchParams.get('type');
@@ -76,7 +76,7 @@ export async function handleRequest(req, res) {
     return sendJSON(res, 405, { error: 'Method Not Allowed' }, { Allow: 'GET, POST' });
   }
 
-  // GET /api/workouts/:id
+  //get workout via ID
   if (pathname.startsWith('/api/workouts/')) {
     if (method !== 'GET') {
       return sendJSON(res, 405, { error: 'Method Not Allowed' }, { Allow: 'GET' });
@@ -90,7 +90,7 @@ export async function handleRequest(req, res) {
     return sendJSON(res, 200, workout);
   }
 
-  // 404 для остальных путей
+  // 404
   if (pathname.startsWith('/api')) {
     return sendJSON(res, 404, { error: 'Route not found' });
   }
